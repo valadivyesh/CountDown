@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Countdown & Quotes App</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <h2>Countdown to New Year</h2>
+    <div id="countdown">Loading...</div>
+    <button onclick="toggleTimer()">Start/Pause</button>
+
+    <h2>Quote Slider</h2>
+    <div id="quote">Loading...</div>
+    <button onclick="prevQuote()">Previous</button>
+    <button onclick="nextQuote()">Next</button>
+
+    <div id="modal">
+      <div id="modalContent">
+        <p>Welcome to Countdown & Quotes App Stay motivated!</p>
+        <button onclick="closeModal()">Close</button>
+      </div>
+    </div>
+    <script src="./count.js"></script>
+  </body>
+</html>
